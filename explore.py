@@ -46,3 +46,31 @@ print("\nExercise 6")
 
 print(df["region"].unique())
 print(df["region"].value_counts())
+
+# Exercise 7
+print("\nExercise 7")
+
+selected = df[["region", "product", "revenue"]]
+
+print(selected.shape)
+
+# Exercise 8
+print("\nExercise 8")
+
+df.to_csv("data/explored.csv", index=False)
+
+print("CSv file saved!")
+
+# Reflection Questions
+
+# 1. A boolean filter checks if each row meets a certain
+# condtion. It keeps the rows that are true and leaves
+# out the ones that are false.
+
+# 2. df["revenue"] returns a series, while
+# df[["revenue"]] returns a DataFrame. This matters
+# when I want to keep my data in a table format
+
+# 3. I would choose pandas because it allows me to 
+# analyze large amounts of data quickly without having 
+# to manually repeat the same steps in Excel.
